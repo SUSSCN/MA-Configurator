@@ -284,8 +284,8 @@ const I18N = {
       "下图为超高精度直接对准（DirectAlign®）的解释。" +
       '<figure class="note-img"><img src="images/DA.png?v=20261109" alt="超高精度直接对准 DirectAlign" loading="lazy" /></figure>',
     "sec.accessories.title": "附属小部件",
-    "sec.chuck.title": "晶圆吸盘",
-    "sec.maskholder.title": "掩模版架",
+    "sec.chuck.title": "吸盘",
+    "sec.maskholder.title": "掩膜版架",
     "sec.bond_alignment.title": "键合对准",
 
     "opt.exposure_area.6round": "6英寸圆形",
@@ -333,45 +333,45 @@ const I18N = {
     "bond.size.ba_pieces": "3英寸及以下小片",
 
     "notes.chuck":
-      "1. 真空接触 Chuck 带用于形成真空腔体的橡胶圈；真空接触分辨率最高，掩模版损伤也最大。<br/>" +
-      "2. 背面对准 Chuck 带背面显微镜观察窗。<br/>" +
-      "3. 透明衬底建议配置抗反射涂层 Chuck，防止紫外光透射到 Chuck 反射造成二次曝光。<br/>" +
+      "1. 真空接触吸盘配有用于形成真空腔体的橡胶圈；真空接触分辨率最高，掩模版损伤也最大。<br/>" +
+      "2. 背面对准吸盘带有背面显微镜观察窗。<br/>" +
+      "3. 透明衬底建议配置抗反射涂层吸盘，防止紫外光透射到吸盘反射造成二次曝光。<br/>" +
       "4. 特殊要求（大翘曲 >200 µm、超厚片 >3 mm、高精度平边对准）需配 LED 背光或镜面反射。",
     "notes.maskholder":
       "1. 方形开孔方便首层掩模版寻边式对准，但吸附 Mask 的真空区较小；建议圆形晶圆选圆形开孔，方形晶圆选方形开孔。<br/>" +
       "2. 非接触式找平可减少掩模版损伤，但价格较高，科研教育或低产量单位可不选。<br/>" +
-      "3. 9″ 与 14″ 因 Mask 价格较贵，无论是否选择，都会提供支持非接触式找平的掩模版架。",
+      "3. 9″ 与 14″ 因 Mask 价格较贵，无论是否选择，都会提供支持非接触式找平的掩膜版架。",
     "notes.bond":
       "a. 键合对准用于键合（Bonding）工艺中晶圆与小片的对准，可按工艺需求同时选择多种晶圆尺寸。<br/>" +
       "b. 支持 8″、6″、4″ 晶圆以及 3″ 及以下小片，可根据产线需求多选。<br/>" +
       "c. 若需在键合对准机上直接完成对准（无需转移至对准机），可额外勾选「直接键合」选项。" +
       '<figure class="note-img"><img src="images/BA.png?v=20261109" alt="键合对准 Bond Alignment" loading="lazy" /></figure>',
 
-    "dyn.chuckTitle": "晶圆吸盘 Chuck #{n}",
-    "dyn.holderTitle": "掩模版架 Mask Holder #{n}",
+    "dyn.chuckTitle": "吸盘 Chuck #{n}",
+    "dyn.holderTitle": "掩膜版架 Mask Holder #{n}",
     "dyn.waferSize": "晶圆尺寸 Wafer Size",
     "dyn.substrate": "衬底类型 Substrate Type",
     "dyn.openingShape": "开孔形状 Opening Shape",
     "substrate.round": "圆形晶圆",
     "substrate.square": "方形衬底",
     "dyn.openingSize": "曝光孔大小 Exposure Opening Size",
-    "dyn.nonstd": "非标准晶圆夹具 Non-standard Chuck",
+    "dyn.nonstd": "非标准吸盘 Non-standard Chuck",
     "dyn.nonstdNone": "— 标准（不选）—",
-    "dyn.addChuck": "增加晶圆吸盘",
+    "dyn.addChuck": "增加吸盘",
     "dyn.reset": "重置",
     "dyn.remove": "删除",
-    "dyn.addHolder": "增加掩模版架",
+    "dyn.addHolder": "增加掩膜版架",
     "dyn.addBond": "添加键合对准功能",
     "dyn.removeBond": "移除键合对准功能",
-    "dyn.noChuck": "尚未添加晶圆吸盘，点击上方按钮添加。",
-    "dyn.noHolder": "尚未添加掩模版架，点击上方按钮添加。",
+    "dyn.noChuck": "尚未添加吸盘，点击上方按钮添加。",
+    "dyn.noHolder": "尚未添加掩膜版架，点击上方按钮添加。",
     "dyn.noBond": "尚未添加键合对准功能，点击上方按钮添加。",
     "dyn.bondDirect": "在对准机上进行直接键合",
-    "dyn.chuckKey": "Chuck #{n}",
-    "dyn.holderKey": "Mask Holder #{n}",
+    "dyn.chuckKey": "吸盘 #{n}",
+    "dyn.holderKey": "掩膜版架 #{n}",
     "dyn.bondKey": "键合对准",
     "dyn.unspecified": "未指定",
-    "dyn.unspecifiedNonStd": "未指定非标夹具",
+    "dyn.unspecifiedNonStd": "未指定非标吸盘",
     "size.nonstd": "非标",
     "chuck.bsa.yes": "支持BSA",
     "chuck.bsa.no": "不支持BSA",
@@ -385,7 +385,7 @@ const I18N = {
     "val.owner": "负责人",
     "val.exposure": "曝光范围",
     "val.alignment": "对准方式",
-    "val.devices": "晶圆吸盘或掩模版（至少一个）",
+    "val.devices": "吸盘或掩模版（至少一个）",
     "err.import": "导入失败：JSON 格式错误。",
     "meta.customer": "客户：{v}",
     "meta.owner": "负责人：{v}",
