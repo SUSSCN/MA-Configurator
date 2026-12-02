@@ -8,7 +8,6 @@
 const MODELS = [
   { id: "maba6", name: "MA/BA6 Gen4", en: "Mask & Bond Aligner", automation: "Semi-Automated", wafer: '6"', tag: "标准 · 半自动", img: "images/MA68Gen4.png" },
   { id: "maba8", name: "MA/BA8 Gen4", en: "Mask & Bond Aligner", automation: "Semi-Automated", wafer: '8"', tag: "标准 · 半自动", img: "images/MA68Gen4.png" },
-  { id: "ma12", name: "MA12 Gen3", en: "Mask Aligner", automation: "Semi-Automated", wafer: '12"', tag: "200 / 300 mm · 半自动", img: "images/MA12.png" },
 ];
 
 const SECTIONS = [
@@ -17,14 +16,12 @@ const SECTIONS = [
     notes:
       "a. 曝光范围指单次曝光所能覆盖的晶圆区域尺寸，应与晶圆尺寸及掩模版尺寸相匹配。<br/>" +
       "b. 圆形（Round）曝光适合大多数圆形晶圆，光斑为圆形；方形（Squared）曝光适合方形基片或需整片曝光的大面积图形，光斑为方形。<br/>" +
-      "c. 不同机型支持的曝光范围不同：MA/BA6 Gen4 支持 6″，MA/BA8 Gen4 支持 8″，MA12 Gen3 支持 12″。",
+      "c. 不同机型支持的曝光范围不同：MA/BA6 Gen4 支持 6″，MA/BA8 Gen4 支持 8″。",
     options: [
       { id: "6round", zh: "6英寸圆形", en: '6" Round', models: ["maba6"] },
       { id: "6sq", zh: "6英寸方形", en: '6" Squared', models: ["maba6"] },
       { id: "8round", zh: "8英寸圆形", en: '8" Round', models: ["maba8"] },
       { id: "8sq", zh: "8英寸方形", en: '8" Squared', models: ["maba8"] },
-      { id: "12round", zh: "12英寸圆形", en: '12" Round', models: ["ma12"] },
-      { id: "12sq", zh: "12英寸方形", en: '12" Squared', models: ["ma12"] },
     ],
   },
   {
@@ -35,11 +32,11 @@ const SECTIONS = [
       "c. 若对准标记从上方和下方都无法观察到，可增配 IR 模块。",
     options: [
       { id: "tsa", zh: "TSA（仅正面）", en: "Top Side Alignment", imgs: ["images/TSA.png"] },
-      { id: "tsa_bsa", zh: "TSA + BSA（正面 + 背面）", en: "Top + Bottom Side Alignment", imgs: ["images/TSA.png", "images/BSA.png"], models: ["maba6", "maba8", "ma12"] },
-      { id: "bsa", zh: "BSA（仅背面）", en: "Bottom Side Alignment", imgs: ["images/BSA.png"], models: ["maba6", "maba8", "ma12"] },
-      { id: "ir_tsa", zh: "TSA + BSA + IR Visualization via TSA（正面 + 背面 + 红外背面光源，正面观察）", en: "TSA + BSA + IR Visualization via TSA", imgs: ["images/IR1.png"], models: ["maba6", "maba8", "ma12"] },
-      { id: "ir_bsa", zh: "TSA + BSA + IR Visualization via BSA（正面 + 背面 + 红外正面光源，背面观察）", en: "TSA + BSA + IR Visualization via BSA", imgs: ["images/IR2.png"], models: ["maba6", "maba8", "ma12"] },
-      { id: "none", zh: "No Alignment（不做对准）", en: "No Alignment", models: ["maba6", "maba8", "ma12"] },
+      { id: "tsa_bsa", zh: "TSA + BSA（正面 + 背面）", en: "Top + Bottom Side Alignment", imgs: ["images/TSA.png", "images/BSA.png"], models: ["maba6", "maba8"] },
+      { id: "bsa", zh: "BSA（仅背面）", en: "Bottom Side Alignment", imgs: ["images/BSA.png"], models: ["maba6", "maba8"] },
+      { id: "ir_tsa", zh: "TSA + BSA + IR Visualization via TSA（正面 + 背面 + 红外背面光源，正面观察）", en: "TSA + BSA + IR Visualization via TSA", imgs: ["images/IR1.png"], models: ["maba6", "maba8"] },
+      { id: "ir_bsa", zh: "TSA + BSA + IR Visualization via BSA（正面 + 背面 + 红外正面光源，背面观察）", en: "TSA + BSA + IR Visualization via BSA", imgs: ["images/IR2.png"], models: ["maba6", "maba8"] },
+      { id: "none", zh: "No Alignment（不做对准）", en: "No Alignment", models: ["maba6", "maba8"] },
     ],
   },
   {
@@ -92,9 +89,9 @@ const SECTIONS = [
       { id: "intensity_meter", zh: "原装光强计", en: "Intensity Meter" },
       { id: "vacuum_pump", zh: "厂务真空泵", en: "Facility Vacuum Pump" },
       { id: "sector_disk", zh: "分区曝光板", en: "Sector Exposure Disk" },
-      { id: "filter_cda", zh: "压缩空气滤芯", en: "Filter Unit CDA", models: ["maba6", "maba8", "ma12"] },
-      { id: "cassette_tray", zh: "片盒托盘", en: "Cassette Tray", models: ["maba6", "maba8", "ma12"] },
-      { id: "tool_tray", zh: "工装夹具收纳托盘", en: "Tool Tray", models: ["maba6", "maba8", "ma12"] },
+      { id: "filter_cda", zh: "压缩空气滤芯", en: "Filter Unit CDA", models: ["maba6", "maba8"] },
+      { id: "cassette_tray", zh: "片盒托盘", en: "Cassette Tray", models: ["maba6", "maba8"] },
+      { id: "tool_tray", zh: "工装夹具收纳托盘", en: "Tool Tray", models: ["maba6", "maba8"] },
     ],
   },
 ];
@@ -103,6 +100,11 @@ const CHUCK_OPTIONS = [
   { id: "vac_contact", zh: "支持真空接触", en: "Vacuum Contact" },
   { id: "bsa", zh: "支持背面对准", en: "BSA (Backside Alignment)" },
   { id: "teflon", zh: "支持抗反射涂层", en: "Teflon / Anti-reflection Coating" },
+];
+
+const CHUCK_SUBSTRATES = [
+  { id: "round", zh: "圆形晶圆", en: "Round Wafer" },
+  { id: "square", zh: "方形衬底", en: "Square Substrate" },
 ];
 
 const BOND_SIZES = [
@@ -153,7 +155,6 @@ function nonStandardLabel(c) {
 const sizeLabel = (s) => (s === "非标" ? t("size.nonstd") : s);
 
 function chuckWaferSizes(model) {
-  if (model === "ma12") return ['6"', '8"', '12"', "非标"];
   return ['2"', '3"', '4"', '6"', '8"', "非标"];
 }
 
@@ -184,13 +185,13 @@ const MASK_HOLDER_NOTES =
 const state = {
   lang: "en",
   model: "maba6",
-  selection: { light_source: "led" }, // { sectionId: optionId | [optionId,...] }
+  selection: { light_source: "led", exposure_mode: "cpc", auto_alignment: "manual" }, // { sectionId: optionId | [optionId,...] }
   chucks: [],          // [{ waferSize, options:Set }]
   maskHolders: [],     // [{ options:Set }]
   bondAlignment: null, // null 或 { sizes:[], direct:false }
 };
 
-const MODEL_SHORT = { maba6: "MA6", maba8: "MA8", ma12: "MA12" };
+const MODEL_SHORT = { maba6: "MA6", maba8: "MA8" };
 
 const $ = (sel) => document.querySelector(sel);
 const $$ = (sel) => document.querySelectorAll(sel);
@@ -333,6 +334,13 @@ function renderChuckSection(idx) {
   const waferSizes = chuckWaferSizes(state.model);
   const rows = state.chucks.map((c, i) => {
     const isNonStd = c.waferSize === "非标";
+    const waferField = `
+      <label class="chuck-wafer">${t("dyn.waferSize")}：
+        <select data-action="chuck-wafer" data-i="${i}">
+          ${waferSizes.map((s) => `<option value="${s.replace(/"/g, "&quot;")}" ${c.waferSize === s ? "selected" : ""}>${sizeLabel(s)}</option>`).join("")}
+        </select>
+      </label>`;
+    let fields = waferField;
     let extra = "";
     if (isNonStd) {
       extra = `
@@ -343,17 +351,24 @@ function renderChuckSection(idx) {
         </select>
       </label>`;
     } else {
-      extra = `
-      <div class="dyn-options">
-      ${CHUCK_OPTIONS.map((o) => {
-        const checked = c.options.has(o.id);
-        const key = `chuckopt.${o.id}`;
-        return `
-          <label class="option ${checked ? "selected" : ""}">
+      const substrate = c.substrate || "round";
+      fields = `
+      <div class="dyn-field-row">
+        ${waferField}
+        <label class="chuck-wafer">${t("dyn.substrate")}：
+          <select data-action="chuck-substrate" data-i="${i}">
+            ${CHUCK_SUBSTRATES.map((s) => `<option value="${s.id}" ${substrate === s.id ? "selected" : ""}>${L("substrate." + s.id, s.zh)}</option>`).join("")}
+          </select>
+        </label>
+        ${CHUCK_OPTIONS.map((o) => {
+          const checked = c.options.has(o.id);
+          const key = `chuckopt.${o.id}`;
+          return `
+          <label class="option field-check ${checked ? "selected" : ""}">
             <input type="checkbox" data-action="chuck-opt" data-i="${i}" value="${o.id}" ${checked ? "checked" : ""} />
             <span class="option-label"><span class="zh">${L(key, o.zh)}</span><span class="en">${sub(key)}</span></span>
           </label>`;
-      }).join("")}
+        }).join("")}
       </div>`;
     }
     return `
@@ -362,11 +377,7 @@ function renderChuckSection(idx) {
         <span class="dyn-title">${t("dyn.chuckTitle", { n: i + 1 })}</span>
         <button class="btn icon-btn" data-action="remove-chuck" data-i="${i}" title="${t("dyn.remove")}">✕</button>
       </div>
-      <label class="chuck-wafer">${t("dyn.waferSize")}：
-        <select data-action="chuck-wafer" data-i="${i}">
-          ${waferSizes.map((s) => `<option value="${s.replace(/"/g, "&quot;")}" ${c.waferSize === s ? "selected" : ""}>${sizeLabel(s)}</option>`).join("")}
-        </select>
-      </label>
+      ${fields}
       ${extra}
     </div>`;
   }).join("");
@@ -387,33 +398,41 @@ function renderChuckSection(idx) {
 
 function renderMaskHolderSection(idx) {
   const sizes = maskHolderSizes(state.model);
-  const rows = state.maskHolders.map((m, i) => `
+  const rows = state.maskHolders.map((m, i) => {
+    const opening = m.options.has("square") ? "square" : "round";
+    const others = MASK_HOLDER_OPTIONS.filter((o) => o.id !== "round" && o.id !== "square");
+    return `
     <div class="dyn-row">
       <div class="dyn-row-head">
         <span class="dyn-title">${t("dyn.holderTitle", { n: i + 1 })}</span>
         <button class="btn icon-btn" data-action="remove-maskholder" data-i="${i}" title="${t("dyn.remove")}">✕</button>
       </div>
-      <label class="chuck-wafer">${t("dyn.openingSize")}：
-        <select data-action="maskholder-size" data-i="${i}">
-          ${sizes.map((s) => `<option value="${s.replace(/"/g, "&quot;")}" ${m.openingSize === s ? "selected" : ""}>${s}</option>`).join("")}
-        </select>
-      </label>
-      <div class="dyn-options">
-      ${MASK_HOLDER_OPTIONS.map((o) => {
-        const checked = m.options.has(o.id);
-        const isOpening = o.id === "round" || o.id === "square";
-        const type = isOpening ? "radio" : "checkbox";
-        const action = isOpening ? "maskholder-opening" : "maskholder-opt";
-        const name = isOpening ? `maskholder-opening-${i}` : `maskholder-opt-${i}`;
-        const key = `mhopt.${o.id}`;
-        return `
-          <label class="option ${checked ? "selected" : ""}">
-            <input type="${type}" data-action="${action}" data-i="${i}" name="${name}" value="${o.id}" ${checked ? "checked" : ""} />
+      <div class="dyn-field-row">
+        <label class="chuck-wafer">${t("dyn.openingSize")}：
+          <select data-action="maskholder-size" data-i="${i}">
+            ${sizes.map((s) => `<option value="${s.replace(/"/g, "&quot;")}" ${m.openingSize === s ? "selected" : ""}>${s}</option>`).join("")}
+          </select>
+        </label>
+        <label class="chuck-wafer">${t("dyn.openingShape")}：
+          <select data-action="maskholder-opening" data-i="${i}">
+            ${["round", "square"].map((id) => {
+              const o = MASK_HOLDER_OPTIONS.find((x) => x.id === id);
+              return `<option value="${id}" ${opening === id ? "selected" : ""}>${L(`mhopt.${id}`, o ? o.zh : id)}</option>`;
+            }).join("")}
+          </select>
+        </label>
+        ${others.map((o) => {
+          const checked = m.options.has(o.id);
+          const key = `mhopt.${o.id}`;
+          return `
+          <label class="option field-check ${checked ? "selected" : ""}">
+            <input type="checkbox" data-action="maskholder-opt" data-i="${i}" value="${o.id}" ${checked ? "checked" : ""} />
             <span class="option-label"><span class="zh">${L(key, o.zh)}</span><span class="en">${sub(key)}</span></span>
           </label>`;
-      }).join("")}
+        }).join("")}
       </div>
-    </div>`).join("");
+    </div>`;
+  }).join("");
 
   return `
     <section class="section" data-section="maskholder">
@@ -506,8 +525,8 @@ function updateAlignmentImage() {
     <figure class="align-item"><img src="${src}?v=20261109" alt="${alt}" loading="lazy" /></figure>`).join("");
 }
 
-const WAFER_MM = { "4": 100, "6": 150, "8": 200, "12": 300 };
-const SIZE_SCALE = { "4": 38, "6": 54, "8": 70, "12": 86 };
+const WAFER_MM = { "4": 100, "6": 150, "8": 200 };
+const SIZE_SCALE = { "4": 38, "6": 54, "8": 70 };
 
 function renderExposureSchematic() {
   const el = document.querySelector("[data-exposure-schematic]");
@@ -631,6 +650,7 @@ function onSectionsChange(e) {
     else if (action === "maskholder-opt") { const s = state.maskHolders[i].options; t.checked ? s.add(t.value) : s.delete(t.value); }
     else if (action === "maskholder-opening") { const s = state.maskHolders[i].options; s.delete("round"); s.delete("square"); s.add(t.value); }
     else if (action === "chuck-nonstandard") state.chucks[i].nonStandard = t.value;
+    else if (action === "chuck-substrate") state.chucks[i].substrate = t.value;
     else if (action === "maskholder-size") state.maskHolders[i].openingSize = t.value;
     else if (action === "bond-size") { if (state.bondAlignment) { const s = new Set(state.bondAlignment.sizes); t.checked ? s.add(t.value) : s.delete(t.value); state.bondAlignment.sizes = [...s]; } }
     else if (action === "bond-direct") { if (state.bondAlignment) state.bondAlignment.direct = t.checked; }
@@ -670,10 +690,10 @@ function onSectionsClick(e) {
   const action = btn.dataset.action;
   const i = parseInt(btn.dataset.i, 10);
   switch (action) {
-    case "add-chuck": state.chucks.push({ waferSize: defaultChuckWafer(state.model), options: new Set(), nonStandard: "" }); break;
+    case "add-chuck": state.chucks.push({ waferSize: defaultChuckWafer(state.model), substrate: "round", options: new Set(), nonStandard: "" }); break;
     case "remove-chuck": state.chucks.splice(i, 1); break;
     case "reset-chucks": state.chucks = []; break;
-    case "add-maskholder": state.maskHolders.push({ openingSize: defaultChuckWafer(state.model), options: new Set() }); break;
+    case "add-maskholder": state.maskHolders.push({ openingSize: defaultChuckWafer(state.model), options: new Set(["round"]) }); break;
     case "remove-maskholder": state.maskHolders.splice(i, 1); break;
     case "reset-maskholders": state.maskHolders = []; break;
     case "add-bond": state.bondAlignment = { sizes: [], direct: false }; break;
@@ -768,7 +788,8 @@ function updateSummary() {
         const o = CHUCK_OPTIONS.find((x) => x.id === id);
         return L(`chuckopt.${id}`, o ? o.zh : id);
       });
-      parts = [sizeLabel(c.waferSize), ...opts];
+      const substrate = c.substrate === "square" ? "square" : "round";
+      parts = [sizeLabel(c.waferSize), L(`substrate.${substrate}`, substrate === "square" ? "方形衬底" : "圆形晶圆"), ...opts];
     }
     items.push({ key: t("dyn.chuckKey", { n: i + 1 }), val: parts.join(" · ") });
   });
@@ -817,7 +838,7 @@ function serializeState() {
     owner: $("#owner-name").value,
     date: $("#quote-date").value,
     selection: state.selection,
-    chucks: state.chucks.map((c) => ({ waferSize: c.waferSize, options: [...c.options], nonStandard: c.nonStandard || "" })),
+    chucks: state.chucks.map((c) => ({ waferSize: c.waferSize, substrate: c.substrate || "round", options: [...c.options], nonStandard: c.nonStandard || "" })),
     maskHolders: state.maskHolders.map((m) => ({ openingSize: m.openingSize || "", options: [...m.options] })),
     bondAlignment: state.bondAlignment ? { sizes: [...state.bondAlignment.sizes], direct: state.bondAlignment.direct } : null,
   };
@@ -831,18 +852,23 @@ function deserializeState(data) {
   $("#quote-date").value = data.date || "";
   state.selection = data.selection || {};
   if (!state.selection.light_source) state.selection.light_source = "led";
+  if (!state.selection.exposure_mode) state.selection.exposure_mode = "cpc";
+  if (!state.selection.auto_alignment) state.selection.auto_alignment = "manual";
   cleanSelectionForModel();
   state.chucks = (data.chucks || []).map((c) => {
     const sizes = chuckWaferSizes(state.model);
     const presets = nonStandardChucks(state.model);
     const waferSize = sizes.includes(c.waferSize) ? c.waferSize : defaultChuckWafer(state.model);
     const nonStandard = c.nonStandard && presets.some((p) => p.id === c.nonStandard) ? c.nonStandard : "";
-    return { waferSize, options: new Set(c.options || []), nonStandard };
+    const substrate = c.substrate === "square" ? "square" : "round";
+    return { waferSize, substrate, options: new Set(c.options || []), nonStandard };
   });
   state.maskHolders = (data.maskHolders || []).map((m) => {
     const sizes = maskHolderSizes(state.model);
     const openingSize = sizes.includes(m.openingSize) ? m.openingSize : defaultChuckWafer(state.model);
-    return { openingSize, options: new Set(m.options || []) };
+    const options = new Set(m.options || []);
+    if (!options.has("round") && !options.has("square")) options.add("round");
+    return { openingSize, options };
   });
   state.bondAlignment = data.bondAlignment && Array.isArray(data.bondAlignment.sizes)
     ? { sizes: data.bondAlignment.sizes.filter((id) => BOND_SIZES.some((o) => o.id === id)), direct: !!data.bondAlignment.direct }
@@ -901,7 +927,7 @@ function printConfig() {
 
 function resetAll() {
   state.model = "maba6";
-  state.selection = { light_source: "led" };
+  state.selection = { light_source: "led", exposure_mode: "cpc", auto_alignment: "manual" };
   state.chucks = [];
   state.maskHolders = [];
   state.bondAlignment = null;

@@ -16,9 +16,9 @@ const HTML_LANG = { en: "en", zh: "zh-CN", de: "de", ja: "ja", ko: "ko" };
 
 const I18N = {
   en: {
-    "app.title": "SUSS Mask & Bond Aligner Configurator · MA6 / MA8 / MA12",
+    "app.title": "SUSS Mask & Bond Aligner Configurator · MA6 / MA8",
     "brand.title": "Mask & Bond Aligner Configurator",
-    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4 · MA12 Gen3",
+    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4",
     "field.customer": "Customer",
     "field.owner": "Owner",
     "field.date": "Date",
@@ -59,14 +59,12 @@ const I18N = {
     "model.maba6.tag": "Standard · Semi-Automated",
     "model.maba8.kind": "Mask & Bond Aligner",
     "model.maba8.tag": "Standard · Semi-Automated",
-    "model.ma12.kind": "Mask Aligner",
-    "model.ma12.tag": "200 / 300 mm · Semi-Automated",
 
     "sec.exposure_area.title": "Exposure Area",
     "sec.exposure_area.notes":
       "a. The exposure area is the wafer area covered by a single exposure and should match both wafer and mask size.<br/>" +
       "b. Round exposure suits most round wafers; squared exposure suits square substrates or full-field exposure of large patterns.<br/>" +
-      "c. Supported ranges differ by model: MA/BA6 Gen4 6″, MA/BA8 Gen4 8″, MA12 Gen3 12″.",
+      "c. Supported ranges differ by model: MA/BA6 Gen4 6″, MA/BA8 Gen4 8″.",
     "sec.alignment.title": "Alignment Type",
     "sec.alignment.notes":
       "a. Three alignment modes are available: TSA (top side), BSA (bottom side) and IR (infrared).<br/>" +
@@ -99,8 +97,6 @@ const I18N = {
     "opt.exposure_area.6sq": '6″ Squared',
     "opt.exposure_area.8round": '8″ Round',
     "opt.exposure_area.8sq": '8″ Squared',
-    "opt.exposure_area.12round": '12″ Round',
-    "opt.exposure_area.12sq": '12″ Squared',
 
     "opt.alignment.tsa": "TSA (Top Side Only)",
     "opt.alignment.tsa_bsa": "TSA + BSA (Top + Bottom)",
@@ -160,6 +156,10 @@ const I18N = {
     "dyn.chuckTitle": "Chuck #{n}",
     "dyn.holderTitle": "Mask Holder #{n}",
     "dyn.waferSize": "Wafer Size",
+    "dyn.substrate": "Substrate Type",
+    "dyn.openingShape": "Opening Shape",
+    "substrate.round": "Round Wafer",
+    "substrate.square": "Square Substrate",
     "dyn.openingSize": "Exposure Opening Size",
     "dyn.nonstd": "Non-standard Chuck",
     "dyn.nonstdNone": "— Standard (none) —",
@@ -211,9 +211,9 @@ const I18N = {
   },
 
   zh: {
-    "app.title": "SUSS 掩模 / 键合对准机配置器 · MA6 / MA8 / MA12",
+    "app.title": "SUSS 掩模 / 键合对准机配置器 · MA6 / MA8",
     "brand.title": "掩模 / 键合对准机配置器",
-    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4 · MA12 Gen3",
+    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4",
     "field.customer": "客户名称",
     "field.owner": "负责人",
     "field.date": "日期",
@@ -254,14 +254,12 @@ const I18N = {
     "model.maba6.tag": "标准 · 半自动",
     "model.maba8.kind": "掩模 / 键合对准机",
     "model.maba8.tag": "标准 · 半自动",
-    "model.ma12.kind": "掩模对准机",
-    "model.ma12.tag": "200 / 300 mm · 半自动",
 
     "sec.exposure_area.title": "曝光范围",
     "sec.exposure_area.notes":
       "a. 曝光范围指单次曝光所能覆盖的晶圆区域尺寸，应与晶圆尺寸及掩模版尺寸相匹配。<br/>" +
       "b. 圆形（Round）曝光适合大多数圆形晶圆，光斑为圆形；方形（Squared）曝光适合方形基片或需整片曝光的大面积图形，光斑为方形。<br/>" +
-      "c. 不同机型支持的曝光范围不同：MA/BA6 Gen4 支持 6″，MA/BA8 Gen4 支持 8″，MA12 Gen3 支持 12″。",
+      "c. 不同机型支持的曝光范围不同：MA/BA6 Gen4 支持 6″，MA/BA8 Gen4 支持 8″。",
     "sec.alignment.title": "对准方式",
     "sec.alignment.notes":
       "a. 共有三种对准方式：TSA 正面、BSA 背面、IR 红外。<br/>" +
@@ -294,8 +292,6 @@ const I18N = {
     "opt.exposure_area.6sq": "6英寸方形",
     "opt.exposure_area.8round": "8英寸圆形",
     "opt.exposure_area.8sq": "8英寸方形",
-    "opt.exposure_area.12round": "12英寸圆形",
-    "opt.exposure_area.12sq": "12英寸方形",
 
     "opt.alignment.tsa": "TSA（仅正面）",
     "opt.alignment.tsa_bsa": "TSA + BSA（正面 + 背面）",
@@ -354,6 +350,10 @@ const I18N = {
     "dyn.chuckTitle": "晶圆吸盘 Chuck #{n}",
     "dyn.holderTitle": "掩模版架 Mask Holder #{n}",
     "dyn.waferSize": "晶圆尺寸 Wafer Size",
+    "dyn.substrate": "衬底类型 Substrate Type",
+    "dyn.openingShape": "开孔形状 Opening Shape",
+    "substrate.round": "圆形晶圆",
+    "substrate.square": "方形衬底",
     "dyn.openingSize": "曝光孔大小 Exposure Opening Size",
     "dyn.nonstd": "非标准晶圆夹具 Non-standard Chuck",
     "dyn.nonstdNone": "— 标准（不选）—",
@@ -405,9 +405,9 @@ const I18N = {
   },
 
   de: {
-    "app.title": "SUSS Masken- & Bond-Ausrichter Konfigurator · MA6 / MA8 / MA12",
+    "app.title": "SUSS Masken- & Bond-Ausrichter Konfigurator · MA6 / MA8",
     "brand.title": "Masken- & Bond-Ausrichter Konfigurator",
-    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4 · MA12 Gen3",
+    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4",
     "field.customer": "Kunde",
     "field.owner": "Verantwortlich",
     "field.date": "Datum",
@@ -448,14 +448,12 @@ const I18N = {
     "model.maba6.tag": "Standard · Halbautom.",
     "model.maba8.kind": "Masken- & Bond-Ausrichter",
     "model.maba8.tag": "Standard · Halbautom.",
-    "model.ma12.kind": "Maskenausrichter",
-    "model.ma12.tag": "200 / 300 mm · Halbautom.",
 
     "sec.exposure_area.title": "Belichtungsbereich",
     "sec.exposure_area.notes":
       "a. Der Belichtungsbereich ist die Fläche, die eine einzelne Belichtung auf dem Wafer abdeckt, und sollte zu Wafer- und Maskengröße passen.<br/>" +
       "b. Runde Belichtung eignet sich für die meisten runden Wafer, quadratische für quadratische Substrate oder großflächige Vollfeld-Belichtung.<br/>" +
-      "c. Der unterstützte Bereich hängt vom Modell ab: MA/BA6 Gen4 6″, MA/BA8 Gen4 8″, MA12 Gen3 12″.",
+      "c. Der unterstützte Bereich hängt vom Modell ab: MA/BA6 Gen4 6″, MA/BA8 Gen4 8″.",
     "sec.alignment.title": "Ausrichtungsart",
     "sec.alignment.notes":
       "a. Es gibt drei Arten: TSA (Vorderseite), BSA (Rückseite) und IR (Infrarot).<br/>" +
@@ -488,8 +486,6 @@ const I18N = {
     "opt.exposure_area.6sq": "6″ quadratisch",
     "opt.exposure_area.8round": "8″ rund",
     "opt.exposure_area.8sq": "8″ quadratisch",
-    "opt.exposure_area.12round": "12″ rund",
-    "opt.exposure_area.12sq": "12″ quadratisch",
 
     "opt.alignment.tsa": "TSA (nur Vorderseite)",
     "opt.alignment.tsa_bsa": "TSA + BSA (Vorder- + Rückseite)",
@@ -548,6 +544,10 @@ const I18N = {
     "dyn.chuckTitle": "Chuck #{n}",
     "dyn.holderTitle": "Maskenhalter #{n}",
     "dyn.waferSize": "Wafergröße",
+    "dyn.substrate": "Substrattyp",
+    "dyn.openingShape": "Öffnungsform",
+    "substrate.round": "Runder Wafer",
+    "substrate.square": "Quadratisches Substrat",
     "dyn.openingSize": "Öffnungsgröße",
     "dyn.nonstd": "Sonder-Chuck",
     "dyn.nonstdNone": "— Standard (keiner) —",
@@ -599,9 +599,9 @@ const I18N = {
   },
 
   ja: {
-    "app.title": "SUSS マスク／ボンドアライナ コンフィギュレータ · MA6 / MA8 / MA12",
+    "app.title": "SUSS マスク／ボンドアライナ コンフィギュレータ · MA6 / MA8",
     "brand.title": "マスク／ボンドアライナ コンフィギュレータ",
-    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4 · MA12 Gen3",
+    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4",
     "field.customer": "顧客名",
     "field.owner": "担当者",
     "field.date": "日付",
@@ -642,14 +642,12 @@ const I18N = {
     "model.maba6.tag": "標準 · 半自動",
     "model.maba8.kind": "マスク／ボンドアライナ",
     "model.maba8.tag": "標準 · 半自動",
-    "model.ma12.kind": "マスクアライナ",
-    "model.ma12.tag": "200 / 300 mm · 半自動",
 
     "sec.exposure_area.title": "露光範囲",
     "sec.exposure_area.notes":
       "a. 露光範囲とは 1 回の露光でカバーできるウェハ領域のサイズで、ウェハサイズとマスクサイズに合わせる必要があります。<br/>" +
       "b. 円形露光はほとんどの円形ウェハに適し、方形露光は方形基板や大面積パターンの全面露光に適しています。<br/>" +
-      "c. 対応範囲は機種ごとに異なります：MA/BA6 Gen4 は 6″、MA/BA8 Gen4 は 8″、MA12 Gen3 は 12″。",
+      "c. 対応範囲は機種ごとに異なります：MA/BA6 Gen4 は 6″、MA/BA8 Gen4 は 8″。",
     "sec.alignment.title": "アライメント方式",
     "sec.alignment.notes":
       "a. アライメント方式は TSA（表面）、BSA（裏面）、IR（赤外）の 3 種類です。<br/>" +
@@ -682,8 +680,6 @@ const I18N = {
     "opt.exposure_area.6sq": "6インチ方形",
     "opt.exposure_area.8round": "8インチ円形",
     "opt.exposure_area.8sq": "8インチ方形",
-    "opt.exposure_area.12round": "12インチ円形",
-    "opt.exposure_area.12sq": "12インチ方形",
 
     "opt.alignment.tsa": "TSA（表面のみ）",
     "opt.alignment.tsa_bsa": "TSA + BSA（表面 + 裏面）",
@@ -742,6 +738,10 @@ const I18N = {
     "dyn.chuckTitle": "ウェハチャック #{n}",
     "dyn.holderTitle": "マスクホルダー #{n}",
     "dyn.waferSize": "ウェハサイズ",
+    "dyn.substrate": "基板タイプ",
+    "dyn.openingShape": "開口形状",
+    "substrate.round": "円形ウェハ",
+    "substrate.square": "角形基板",
     "dyn.openingSize": "露光開口サイズ",
     "dyn.nonstd": "非標準チャック",
     "dyn.nonstdNone": "— 標準（選択なし）—",
@@ -793,9 +793,9 @@ const I18N = {
   },
 
   ko: {
-    "app.title": "SUSS 마스크／본드 정렬기 구성 도구 · MA6 / MA8 / MA12",
+    "app.title": "SUSS 마스크／본드 정렬기 구성 도구 · MA6 / MA8",
     "brand.title": "마스크／본드 정렬기 구성 도구",
-    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4 · MA12 Gen3",
+    "brand.subtitle": "MA/BA6 Gen4 · MA/BA8 Gen4",
     "field.customer": "고객명",
     "field.owner": "담당자",
     "field.date": "날짜",
@@ -836,14 +836,12 @@ const I18N = {
     "model.maba6.tag": "표준 · 반자동",
     "model.maba8.kind": "마스크／본드 정렬기",
     "model.maba8.tag": "표준 · 반자동",
-    "model.ma12.kind": "마스크 정렬기",
-    "model.ma12.tag": "200 / 300 mm · 반자동",
 
     "sec.exposure_area.title": "노광 범위",
     "sec.exposure_area.notes":
       "a. 노광 범위는 1회 노광으로 커버되는 웨이퍼 영역 크기이며, 웨이퍼와 마스크 크기에 맞춰야 합니다.<br/>" +
       "b. 원형 노광은 대부분의 원형 웨이퍼에 적합하고, 사각형 노광은 사각 기판이나 대면적 패턴의 전면 노광에 적합합니다.<br/>" +
-      "c. 지원 범위는 모델별로 다릅니다: MA/BA6 Gen4 6″, MA/BA8 Gen4 8″, MA12 Gen3 12″.",
+      "c. 지원 범위는 모델별로 다릅니다: MA/BA6 Gen4 6″, MA/BA8 Gen4 8″.",
     "sec.alignment.title": "정렬 방식",
     "sec.alignment.notes":
       "a. 정렬 방식은 TSA(전면), BSA(후면), IR(적외선) 세 가지입니다.<br/>" +
@@ -876,8 +874,6 @@ const I18N = {
     "opt.exposure_area.6sq": "6인치 사각형",
     "opt.exposure_area.8round": "8인치 원형",
     "opt.exposure_area.8sq": "8인치 사각형",
-    "opt.exposure_area.12round": "12인치 원형",
-    "opt.exposure_area.12sq": "12인치 사각형",
 
     "opt.alignment.tsa": "TSA(전면만)",
     "opt.alignment.tsa_bsa": "TSA + BSA(전면 + 후면)",
@@ -936,6 +932,10 @@ const I18N = {
     "dyn.chuckTitle": "웨이퍼 척 #{n}",
     "dyn.holderTitle": "마스크 홀더 #{n}",
     "dyn.waferSize": "웨이퍼 크기",
+    "dyn.substrate": "기판 유형",
+    "dyn.openingShape": "개구 형상",
+    "substrate.round": "원형 웨이퍼",
+    "substrate.square": "사각 기판",
     "dyn.openingSize": "노광 개구 크기",
     "dyn.nonstd": "비표준 척",
     "dyn.nonstdNone": "— 표준(선택 안 함) —",

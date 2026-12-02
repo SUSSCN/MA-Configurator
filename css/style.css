@@ -98,16 +98,18 @@ body {
 
 /* ---------- 工具箱 ---------- */
 .toolbox {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 0 24px 20px;
+  padding: 22px 24px 28px;
+  background: var(--panel);
+  border-top: 3px solid var(--brand);
 }
 
-.toolbox-head { margin-bottom: 12px; }
+.toolbox-head { max-width: 1280px; margin: 0 auto 12px; }
 .toolbox-head h2 { margin: 0 0 2px; font-size: 17px; }
 .toolbox-head p { margin: 0; color: var(--muted); font-size: 13px; }
 
 .toolbox-grid {
+  max-width: 1280px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
   gap: 14px;
@@ -234,7 +236,7 @@ body {
 
 .model-selector {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 14px;
   margin-bottom: 20px;
 }
@@ -432,6 +434,35 @@ body {
 
 .chuck-wafer { display: flex; align-items: center; gap: 8px; font-size: 13px; margin: 6px 0; }
 .chuck-wafer select { padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; font-size: 13px; }
+.dyn-field-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin: 6px 0;
+}
+.dyn-field-row .chuck-wafer {
+  display: flex;
+  flex: 1 1 110px;
+  min-width: 110px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  margin: 0;
+}
+.dyn-field-row .chuck-wafer select { width: 100%; }
+.dyn-field-row > .field-check {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  margin: 0;
+  min-height: 31px;
+  padding: 5px 7px;
+  background: #fff;
+  border-color: var(--line);
+}
+.dyn-field-row > .field-check input { margin-top: 1px; }
+.dyn-field-row > .field-check .option-label { font-size: 11.5px; line-height: 1.25; }
+.dyn-field-row > .field-check.selected { background: var(--brand-soft); border-color: #bfe3c7; }
 .dyn-options {
   display: flex;
   flex-wrap: nowrap;
@@ -547,7 +578,7 @@ body {
 }
 
 @media print {
-  .topbar, .toolbar, .config-panel, .footer { display: none !important; }
+  .topbar, .toolbar, .config-panel, .toolbox, .footer { display: none !important; }
   .layout { grid-template-columns: 1fr; padding: 0; }
   .summary { position: static; width: 100%; border: none; box-shadow: none; }
   .summary-toolbar, .summary-actions { display: none !important; }
